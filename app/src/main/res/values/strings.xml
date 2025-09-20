@@ -1,0 +1,25 @@
+<resources>
+    <string name="app_name">Music Gear</string>
+    <string name="gear_catalog">Gear Catalog</string>
+    <string name="tuner">Guitar Tuner</string>
+    <string name="metronome">Metronome</string>
+    <string name="chord_library">Chord Library</string>
+    <string name="music_player">Music Player</string>
+    <string name="welcome_message">Welcome to Music Gear</string>
+    <string name="explore_gear">Explore musical instruments and equipment</string>
+    <string name="guitars">Guitars</string>
+    <string name="drums">Drums</string>
+    <string name="keyboards">Keyboards</string>
+    <string name="audio_gear">Audio Gear</string>
+    <string name="start_tuner">Start Tuner</string>
+    <string name="stop_tuner">Stop Tuner</string>
+    <string name="play_metronome">Play</string>
+    <string name="stop_metronome">Stop</string>
+    <string name="bpm">BPM</string>
+    <string name="chord_name">Chord Name</string>
+    <string name="show_chord">Show Chord</string>
+    <string name="gear_details">Gear Details</string>
+    <string name="specifications">Specifications</string>
+    <string name="price_range">Price Range</string>
+    <string name="description">Description</string>
+</resources>

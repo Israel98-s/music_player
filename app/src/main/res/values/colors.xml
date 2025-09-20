@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="colorPrimary">#667eea</color>
+    <color name="colorPrimaryDark">#5a67d8</color>
+    <color name="colorAccent">#FF6B6B</color>
+    
+    <color name="accent_color">#FF6B6B</color>
+    <color name="inactive_color">#66FFFFFF</color>
+    <color name="current_song_background">#33FF6B6B</color>
+    
+    <!-- Album art colors -->
+    <color name="album_1_start">#FF6B6B</color>
+    <color name="album_1_end">#4ECDC4</color>
+    
+    <color name="album_2_start">#A8EDEA</color>
+    <color name="album_2_end">#FED6E3</color>
+    
+    <color name="album_3_start">#D299C2</color>
+    <color name="album_3_end">#FEF9D7</color>
+    
+    <color name="album_4_start">#89F7FE</color>
+    <color name="album_4_end">#66A6FF</color>
+    
+    <color name="album_5_start">#fdbb2d</color>
+    <color name="album_5_end">#22c1c3</color>
+    
+    <color name="album_6_start">#f093fb</color>
+    <color name="album_6_end">#f5576c</color>
+    
+    <color name="album_7_start">#4facfe</color>
+    <color name="album_7_end">#00f2fe</color>
+    
+    <color name="album_8_start">#fa709a</color>
+    <color name="album_8_end">#fee140</color>
+</resources>
